@@ -1,0 +1,76 @@
+:root {
+    --primary-color: hwb(202 16% 24%);
+    --secondary-color: rgb(212, 251, 170);
+    --background-color: lightblue;
+    --text-color: #000;
+    --header-color: #fff;
+    --footer-bg: #000;
+    --footer-text: #fff;
+    --font-main: Arial, sans-serif;
+}
+
+/*este es un reset para evitar problemas de compatibilidad entre navegadores*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/* header */
+header {
+    color: var(--header-color);
+    text-align: center;
+    font-size: 25px;
+    padding: 20px;
+    background: linear-gradient(135deg, var(--primary-color), #1e90ff);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* main */
+main {
+    padding: 20px;
+    background-color: var(--secondary-color);
+    max-width: 1000px;
+    margin: 50px auto;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* footer */
+footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    text-decoration: underline;
+}
+
+/* texto de main */
+.main-content {
+    font-size: 1rem;
+}
+
+.main-content h3 {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin: 15px 0;
+    border-bottom: 4px solid var(--primary-color);
+    padding-bottom: 10px;
+}
+
+.main-content h5 {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
